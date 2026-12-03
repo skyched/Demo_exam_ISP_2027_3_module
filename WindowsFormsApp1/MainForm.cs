@@ -352,7 +352,9 @@ order by prod.id_dubl", conn))
             {
 
                 bool matchesSearch = string.IsNullOrEmpty(searchText) ||
-                                     card.name.ToLower().Contains(searchText);
+                                     card.name.ToLower().Contains(searchText) ||
+                                     card.consist.ToLower().Contains(searchText);
+
                 bool matchesCategory = string.IsNullOrEmpty(Cat) ||
                                        card.cat.Equals(Cat, StringComparison.OrdinalIgnoreCase);
                 card.Visible = matchesSearch && matchesCategory;
