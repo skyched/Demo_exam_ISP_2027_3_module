@@ -1,5 +1,5 @@
 # Триггер на таблицу
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/8c4ba767-0931-4133-94b9-fdb4d417348b" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/8c4ba767-0931-4133-94b9-fdb4d417348b" />
 
 
 
